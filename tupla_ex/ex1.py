@@ -33,4 +33,29 @@ def alinhados(t1, t2, t3):
     x3, y3 = t3
     calculo = x1 * (y2 - y3) + x2 * (y3 - y1) + x3 * (y1 - y2)
     return calculo == 0
+
+def agencia_de_turismo(voos, lista):
+    cidade_a = lista[0]
+    cidade_b = lista[1]
+    i = 0
+    for voo in voos:
+        # if cidade_a == voo[2][0] and cidade_b == voo[2][-1]:
+        #     print(voo)
+        # for cidade in voo[2]:
+        #     if cidade_a == voo[2][0] and cidade_b == cidade:
+        #         print(voo)
+        while i < len(voo[2])-1:
+            if cidade_a == voo[2][i] and cidade_b == voo[2][i+1]:
+                print(voo)
+            i += 1
+
+
+
+def copa_do_mundo(qtde_jogos, classificacao):
+    total = 0
+    for time, ponto in classificacao:
+        total += ponto
+
+    return 3 * qtde_jogos - total
+        
     
